@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Genosse – Marxismus einfach erklärt</title>
+<style>
+:root{--bg:#fafafa;--sf:#fff;--tx:#14161a;--mu:#5b616b;--ac:#d7263d;--ac2:#fde8eb;--bd:#e6e8ec;--ok:#eef6ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--sf:#181b21;--tx:#eef0f3;--mu:#9aa1ad;--ac:#ff5468;--ac2:#2b1519;--bd:#262a32;--ok:#13202e}}
+:root[data-theme="dark"]{--bg:#0f1115;--sf:#181b21;--tx:#eef0f3;--mu:#9aa1ad;--ac:#ff5468;--ac2:#2b1519;--bd:#262a32;--ok:#13202e}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav{max-width:900px;margin:auto;padding:10px 16px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav b{margin-right:auto;font-size:18px}nav b span{color:var(--ac)}
+nav a{padding:7px 14px;border-radius:99px;color:var(--mu);cursor:pointer;font-size:14px;font-weight:500}
+nav a:hover{background:var(--bd)}nav a.on{background:var(--ac);color:#fff}
+main{max-width:900px;margin:auto;padding:28px 16px 60px}
+section{display:none}section.on{display:block}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.08;margin:0 0 14px;letter-spacing:-.03em}
+h2{font-size:28px;margin:0 0 6px;letter-spacing:-.02em}
+h3{font-size:18px;margin:0 0 6px}
+.lead{color:var(--mu);font-size:18px;max-width:600px}
+.hero{padding:40px 0 20px}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.btn{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:12px;padding:12px 20px;font:600 15px inherit;font-family:inherit;cursor:pointer;margin:6px 8px 0 0}
+.btn.g{background:var(--sf);color:var(--tx);border:1px solid var(--bd)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:30px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:18px}
+details{background:var(--sf);border:1px solid var(--bd);border-radius:14px;margin:10px 0}
+summary{cursor:pointer;padding:15px 18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--ac);font-size:22px;line-height:1}
+details[open]>summary::after{content:"–"}
+details>.in{padding:0 18px 16px}
+details details{margin:10px 0 0;border-radius:12px}
+details details summary{font-size:14px;padding:11px 14px}
+.crit{background:var(--bg)}.rep{background:var(--ac2);border-color:transparent}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ac)}
+blockquote{margin:0 0 10px;font-size:20px;line-height:1.4;font-weight:500;letter-spacing:-.01em}
+.src{font-size:13px;color:var(--mu)}.mu{color:var(--mu)}
+.chip{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;background:var(--bd);color:var(--mu);margin-left:6px;font-weight:500}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:8px}
+.pt{display:grid;gap:12px;margin-top:10px}
+.pt>div{padding:12px 14px;border-radius:12px;background:var(--bg)}
+.pt .m{background:var(--ac2)}
+.bar{height:6px;background:var(--bd);border-radius:9px;margin:14px 0 22px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+.q{font-size:22px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
+.info{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ac);color:var(--ac);background:none;font:700 14px Georgia;cursor:pointer;margin-left:8px;vertical-align:middle}
+.exp{display:none;background:var(--ok);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:15px}.exp.on{display:block}
+.scale{display:grid;gap:8px;margin-top:16px}
+.scale button{background:var(--sf);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:13px 16px;font:500 15px inherit;font-family:inherit;cursor:pointer;text-align:left}
+.scale button:hover{border-color:var(--ac);background:var(--ac2)}
+svg text{fill:var(--mu);font:11px system-ui,sans-serif}
+.ov{position:fixed;inset:0;z-index:20;display:none;place-items:center;text-align:center;padding:24px;overflow:hidden}
+.ov.on{display:grid}
+.ov.l{background:linear-gradient(135deg,#b3122a,#e0364a);color:#fff;animation:fi .5s}
+.ov.r{background:#12151b;color:#fff;animation:fi .5s}
+.ov h1{color:inherit}.ov p{max-width:440px;margin:0 auto 14px}
+.big{font-size:70px;animation:bn 1.2s ease-in-out infinite}
+.ov.r .big{animation:pu 1s ease-in-out infinite}
+.cf{position:absolute;top:-30px;font-size:26px;opacity:.7;animation:fall 3s linear infinite}
+@keyframes fi{from{opacity:0}}@keyframes bn{50%{transform:translateY(-14px) scale(1.1)}}@keyframes pu{50%{transform:scale(1.15);opacity:.6}}
+@keyframes fall{to{transform:translateY(110vh) rotate(300deg)}}
+@media (prefers-reduced-motion:reduce){.big,.cf{animation:none}}
+footer{color:var(--mu);font-size:13px;text-align:center;padding:10px 16px 30px}
+#cb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:10;background:var(--ac);color:#fff;border:0;border-radius:99px;padding:13px 20px;font:600 15px system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#cp{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:11;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100vh - 100px));background:var(--sf);border:1px solid var(--bd);border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+#cp.on{display:flex}
+#ch{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--bd);font-weight:600}
+#ch button{background:none;border:0;color:var(--mu);font-size:22px;cursor:pointer;line-height:1}
+#cm{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.mg{max-width:88%;padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.5;white-space:pre-wrap}
+.mg.b{background:var(--bg);align-self:flex-start}.mg.u{background:var(--ac);color:#fff;align-self:flex-end}
+#cs{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}
+#cs button{background:var(--ac2);color:var(--tx);border:0;border-radius:99px;padding:6px 12px;font:13px system-ui,sans-serif;cursor:pointer}
+#cf{display:flex;gap:8px;padding:10px;border-top:1px solid var(--bd)}
+#cf input{flex:1;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:12px;padding:10px 12px;font:15px system-ui,sans-serif;min-width:0}
+#cf button{background:var(--ac);color:#fff;border:0;border-radius:12px;padding:0 16px;font:600 14px system-ui,sans-serif;cursor:pointer}
+#cf button:disabled{opacity:.5}
+#cn{font-size:11px;color:var(--mu);padding:0 14px 8px}
+</style>
+</head>
+<body>
+<header><nav>
+<b>Genosse<span>.</span></b>
+<a data-s="home" class="on">Start</a><a data-s="faq">FAQ</a><a data-s="parteien">Parteien</a><a data-s="quotes">Zitate</a><a data-s="test">Test</a><a data-s="einst">Einstellungen</a>
+</nav></header>
+<main>
+
+<section id="home" class="on">
+<div class="hero"><h1>Marxismus, <em>einfach</em> erklärt.</h1>
+<p class="lead">Komplizierte Theorie in normalen Worten: mit Fragen und Antworten, Gegenargumenten, einem Blick auf die Parteien im Bundestag und einem Test, ob du ein Genosse bist.</p>
+<button class="btn" data-go="faq">Fragen &amp; Antworten</button><button class="btn g" data-go="parteien">Parteien</button><button class="btn g" data-go="test">Zum Test</button></div>
+<div class="grid">
+<div class="card"><h3>Drei Seiten</h3><p class="mu">Marxistische Sicht, Kritik daran und die marxistische Antwort darauf.</p></div>
+<div class="card"><h3>Alle Bundestagsparteien</h3><p class="mu">Ideologie, Kernpunkte und die marxistische Gegenposition, für jede Partei gleich aufgebaut.</p></div>
+<div class="card"><h3>Hobbyprojekt</h3><p class="mu">Gedacht zum Entdecken und Diskutieren, keine offizielle Quelle.</p></div>
+</div>
+</section>
+
+<section id="faq">
+<h2>FAQ</h2>
+<p class="mu">Zuerst die marxistische Sicht. Darunter klappst du die Kritik und die marxistische Antwort darauf auf.</p>
+<div id="faqs"></div>
+</section>
+
+<section id="parteien">
+<h2>Parteien im Bundestag</h2>
+<p class="mu">Parteien des 21. Bundestags nach der Wahl vom 23. Februar 2025 (Sitze laut ZDF: Union 208, AfD 152, SPD 120, Grüne 85, Linke 64, SSW 1). Alle werden gleich behandelt: Ideologie, dann was die Partei entgegnen würde, dann die marxistische Sicht. Das ist die Perspektive des Marxismus, keine neutrale Bewertung.</p>
+<div id="ps"></div>
+</section>
+
+<section id="quotes">
+<h2>Zitate</h2>
+<p class="mu">Marx und Engels sind gemeinfrei. Jedes Zitat wird kurz übersetzt.</p>
+<div id="qs"></div>
+</section>
+
+<section id="test">
+<h2>Bist du ein Genosse?</h2>
+<div id="intro"><p class="lead">20 Aussagen zu Wirtschaft und Gesellschaft. Am Ende siehst du, wo du auf der politischen Landkarte stehst. Mit dem <b>i</b> bekommst du zu jeder Aussage eine Erklärung.</p>
+<button class="btn" id="start">Test starten</button></div>
+<div id="quiz" style="display:none">
+<div class="bar"><i id="pb"></i></div>
+<small class="mu" id="cnt"></small>
+<div class="q"><span id="qt"></span><button class="info" id="ib" aria-label="Erklärung">i</button></div>
+<div class="exp" id="ex"></div>
+<div class="scale" id="sc"></div>
+</div>
+<div id="res" style="display:none"></div>
+</section>
+<section id="einst">
+<h2>Einstellungen</h2>
+<div class="card" style="margin-top:14px">
+<h3>Link zur Website</h3>
+<p class="mu">Kopiere den Link und schicke ihn an Freunde, damit sie die Seite öffnen können.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<input id="lk" readonly value="https://claude.ai/artifact/FXJ5Q7ExdavXc1Enm7vE8d" style="flex:1;min-width:220px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:12px;padding:11px 12px;font:15px system-ui,sans-serif">
+<button class="btn" id="lc" style="margin:0">Link kopieren</button>
+</div>
+<p class="mu" id="lm" style="font-size:14px;margin-bottom:0"></p>
+</div>
+</section>
+</main>
+<footer>Erstellt von Comrade Jan Wolf ★ Für Wahlentscheidungen: Wahl-O-Mat der bpb.</footer>
+<div class="ov" id="ov"></div>
+<button id="cb" style="display:none">★ Frag den Genossen</button>
+<div id="cp" role="dialog" aria-label="KI-Chat"><div id="ch"><span>★ Genosse-Bot</span><button id="cx" aria-label="Schließen">×</button></div><div id="cm"></div><div id="cs"></div><div id="cn">KI-Antworten aus marxistischer Sicht, können Fehler enthalten. Kein neutrales Urteil.</div><div id="cf"><input id="ci" placeholder="Deine Frage …" maxlength=300><button id="cg">Senden</button></div></div>
+
+<script>
+const FAQ=[
+["Warum soll der Verkauf von Waren schlecht sein?","Nicht der Tausch an sich, sondern die Gewinnlogik. Beschäftigte schaffen mehr Wert, als sie als Lohn erhalten. Die Differenz, der <b>Mehrwert</b>, geht an den Besitzer.","Gewinn bezahlt Risiko, Ideen und Investitionen. Preise entstehen aus Angebot und Nachfrage, nicht allein aus Arbeit.","Auch Beschäftigte tragen Risiko: Jobverlust trifft sie härter als Verlust von Kapital. Und das Kapital selbst stammt meist aus früheren Gewinnen. Angebot und Nachfrage erklären, wie Preise schwanken, aber nicht, woher der Gewinn insgesamt kommt."],
+["Was bedeutet „Produktionsmittel“?","Fabriken, Maschinen, Land, Software: alles, womit Waren entstehen. Wer sie besitzt (<b>Bourgeoisie</b>), lebt vom Gewinn. Wer nur Arbeitskraft hat (<b>Proletariat</b>), muss sie verkaufen.","Viele besitzen heute Aktien, Wohneigentum oder gründen selbst. Die Klassen seien durchlässiger.","Produktivvermögen ist extrem ungleich verteilt, ein kleiner Teil besitzt den Großteil. Wer eine Handvoll Aktien hat, bleibt vom Lohn abhängig. Entscheidend ist, ob man vom Besitz leben kann."],
+["Was ist Klassenkampf?","Der Interessengegensatz zwischen Eigentümern und Lohnabhängigen bei Löhnen, Arbeitszeit und Mieten. Marx: Die Geschichte wird von solchen Konflikten vorangetrieben.","Sozialpartnerschaft und Mitbestimmung zeigen, dass Interessen auch ausgleichbar sind.","Diese Zugeständnisse wurden meist erkämpft (Streiks, Arbeiterbewegung) und sind bei Krisen wieder verhandelbar. Der Ausgleich bestätigt den Gegensatz eher, als ihn zu widerlegen."],
+["Sozialismus oder Kommunismus: Was ist der Unterschied?","Sozialismus ist die Übergangsphase mit gemeinsamem Eigentum und Planung. Kommunismus ist das Ziel: keine Klassen, kein Zwangsstaat, jeder nach Fähigkeiten, jedem nach Bedürfnissen.","Die UdSSR und die DDR wurden Diktaturen, der Staat „starb“ nie ab.","Marx wollte demokratische Selbstverwaltung der Arbeitenden. Die UdSSR entstand in einem rückständigen, vom Bürgerkrieg zerrissenen Land und wurde unter Stalin zur Parteidiktatur. Marxisten sehen darin eine Entartung, keine Umsetzung der Theorie."],
+["Warum sind Mieten und Wohnen ein Thema?","Wohnen ist Grundbedürfnis, wird aber als Ware gehandelt. Vermieter verdienen am Besitz, nicht an Arbeit. Marxisten fordern Vergesellschaftung oder starke Mietkontrolle.","Mietdeckel und Enteignung bremsen Neubau. Mehr Angebot senkt Preise besser.","Private bauen dort, wo Rendite winkt, nicht wo Bedarf ist (Luxuswohnungen statt bezahlbarer Wohnungen). Öffentlicher und gemeinnütziger Wohnbau, etwa in Wien, zeigt, dass bezahlbares Wohnen im großen Maßstab funktioniert."],
+["Was ändert Digitalisierung und KI?","Maschinen ersetzen Arbeit. Im Kapitalismus profitieren die Eigentümer der Technik, Beschäftigte verlieren Jobs. Marxisten wollen Technik gemeinsam besitzen.","Technik hat historisch mehr Jobs geschaffen als vernichtet.","Neue Jobs sind oft prekärer und schlechter bezahlt. Die Produktivität stieg stark, die Arbeitszeit sank kaum. Bei Gemeineigentum an Technik könnten alle weniger arbeiten."],
+["Und der Klimawandel?","Das System braucht endloses Wachstum: Profit steht gegen Natur. Marxisten wollen nach Bedarf produzieren, nicht nach Rendite.","CO₂-Preise und Innovation wirken. Planwirtschaften waren oft besonders umweltschädlich.","CO₂-Preise belasten vor allem Normalverdiener, während Konzerne ausweichen. Der Markt investierte 150 Jahre lang in Fossiles, weil es profitabel war. Die Umweltschäden im Ostblock gingen auf Diktatur und Wachstumszwang zurück, nicht auf Planung an sich."],
+["Was ist mit Milliardären?","Große Vermögen sind für Marxisten angeeigneter Mehrwert, nicht nur persönliche Leistung. Daher hohe Vermögensteuer oder gemeinsames Eigentum an Großkonzernen.","Vermögen steckt in Firmen. Hohe Steuern könnten Kapital ins Ausland treiben.","Die Drohung mit Kapitalflucht zeigt genau, wie viel Macht Kapital über die Politik hat. Deshalb reicht Besteuerung nicht, es geht um demokratische Kontrolle der großen Unternehmen."]
+];
+const PARTIES=[
+["CDU/CSU","#2b2b2b","208 Sitze","Christdemokratisch, konservativ-wirtschaftsliberal","Soziale Marktwirtschaft, Wirtschaftswachstum, Leistungsprinzip, Begrenzung irregulärer Migration, starke Bündnisse (EU, NATO), Familie und christlich geprägte Werte.","Soziale Marktwirtschaft verbindet Wohlstand mit sozialem Ausgleich. Privateigentum und Wettbewerb haben nachweislich mehr Wohlstand erzeugt als Planwirtschaft.","Die „soziale“ Marktwirtschaft lässt den Grundgegensatz bestehen: Eigentümer leben von der Arbeit anderer. Wachstum und Leistung bringen vor allem den Besitzenden Gewinne, während Mieten und Lebenskosten Beschäftigte belasten. Mit Gemeineigentum an Schlüsselindustrien würde Wohlstand direkt allen zugutekommen statt über Umwege."],
+["AfD","#2d6fb7","152 Sitze","Nationalkonservativ, rechtspopulistisch, EU-skeptisch","Stärkere Begrenzung der Zuwanderung, Betonung nationaler Identität und Souveränität, Skepsis gegenüber EU und Klimapolitik, niedrigere Steuern, traditionelles Familienbild.","Staatliche Souveränität und kulturelle Identität schützen die Bürger. Probleme wie Wohnungsnot und Sozialkosten ließen sich durch geringere Zuwanderung lindern.","Für Marxisten verläuft der Hauptkonflikt zwischen Kapital und Arbeit, nicht zwischen Einheimischen und Zugewanderten. Wohnungsnot und niedrige Löhne entstehen aus Renditelogik und ließen sich nicht durch Grenzen lösen. Steuersenkungen nützen vor allem hohen Einkommen. „Die Arbeiter haben kein Vaterland“: Solidarität sollte über Klassen statt Nationen laufen."],
+["SPD","#e3000f","120 Sitze","Sozialdemokratisch","Sozialstaat, Mindestlohn, Tarifbindung, Mitbestimmung, soziale Absicherung, Wirtschaft im Rahmen der Marktwirtschaft, europäische Zusammenarbeit.","Reformen im Rahmen der Demokratie und Marktwirtschaft verbessern das Leben konkret und schrittweise. Revolutionäre Umbrüche gefährden Freiheit und Wohlstand.","Die SPD mildert die Folgen des Kapitalismus, ändert aber seine Grundlage nicht. Errungenschaften können bei Krisen wieder gekürzt werden (Agenda 2010 als Beispiel). Marxisten halten nur eine Veränderung der Eigentumsverhältnisse für dauerhaft."],
+["Bündnis 90/Die Grünen","#46962b","85 Sitze","Ökologisch, sozial-liberal, bürgerrechtlich","Klimaschutz und Energiewende, Umbau der Wirtschaft, Bürger- und Minderheitenrechte, europäische Integration, sozial-ökologische Marktwirtschaft.","Marktinstrumente wie CO₂-Preise und Förderung grüner Technik lenken Investitionen wirksam und ohne Zwang um.","Wer Klimaschutz in den Markt einbettet, bleibt an Profitlogik gebunden. Grüne Technik wird nur gebaut, wo sie Rendite bringt, und Kosten tragen oft Normalverdiener. Marxisten sehen Klimakrise und Kapitalismus als zusammengehörig und wollen Energie und Industrie demokratisch planen."],
+["Die Linke","#be3075","64 Sitze","Demokratisch-sozialistisch, links","Umverteilung, Vermögensteuer, Mietendeckel, öffentliche Daseinsvorsorge, höhere Löhne, Friedenspolitik, teilweise Vergesellschaftung.","Mehr Gerechtigkeit ist schrittweise und demokratisch durchsetzbar. Ein vollständiger Systemwechsel hätte keine Mehrheit und birgt Risiken.","Auch hier gilt die gleiche Prüfung: Wer nur im Parlament Reformen anstrebt, lässt Eigentum und Marktmacht unangetastet. Eine marxistische Position betont Selbstorganisation (Gewerkschaften, Bewegungen) und den Bruch mit der Kapitallogik, nicht nur bessere Verteilung."],
+["SSW","#003c8f","1 Sitz","Regionalpartei der dänischen und friesischen Minderheit, sozialdemokratisch-skandinavisch","Minderheitenrechte, Regionalpolitik in Schleswig-Holstein, Sozialstaat nach skandinavischem Vorbild, von der 5-%-Hürde befreit.","Regionale Selbstbestimmung und Minderheitenschutz sichern Vielfalt. Skandinavische Modelle zeigen, dass Marktwirtschaft und Sozialstaat vereinbar sind.","Der Minderheitenschutz ist für Marxisten richtig, löst aber die Klassenfrage nicht. Auch das skandinavische Modell bleibt kapitalistisch, und Errungenschaften sind dort durch Privatisierungen unter Druck geraten."]
+];
+const QUOTES=[
+["„Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen.“","Manifest, 1848","Gesellschaften änderten sich durch Konflikte zwischen Besitzenden und Besitzlosen."],
+["„Die Arbeiter haben kein Vaterland.“","Manifest, 1848","Arbeiter haben in allen Ländern ähnliche Interessen. Die Klasse zählt mehr als die Nation."],
+["„Jeder Klassenkampf ist ein politischer Kampf.“","Manifest, 1848","Wer bessere Löhne will, braucht am Ende Gesetze und Einfluss im Staat."],
+["„Die Philosophen haben die Welt nur verschieden interpretiert; es kömmt darauf an, sie zu verändern.“","Thesen über Feuerbach, 1845","Nachdenken reicht nicht, Theorie soll zum Handeln führen."],
+["„Proletarier aller Länder, vereinigt euch!“","Manifest, 1848","Arbeitende sollen sich über Grenzen hinweg organisieren."],
+["„Der Arbeiter fühlt sich daher erst außer der Arbeit bei sich und in der Arbeit außer sich.“","Ökonomisch-philosophische Manuskripte, 1844","<b>Entfremdung</b>: Fremdbestimmte Arbeit fühlt sich nicht wie das eigene Leben an."]
+];
+const Q=[
+["Wohnen, Energie und Wasser sollten in öffentlicher Hand sein.","Der Staat oder die Kommunen besitzen sie, damit Preise nicht auf Gewinn zielen.","e",-1],
+["Große Konzerne sollten den Beschäftigten oder der Allgemeinheit gehören.","Statt Aktionären entscheiden Belegschaft oder Gesellschaft und erhalten die Gewinne.","e",-1],
+["Gewinn ist ein gerechter Lohn für unternehmerisches Risiko.","Wer Geld und Zeit riskiert, soll den Ertrag bekommen. Marx sieht Gewinn als unbezahlte Arbeit.","e",1],
+["Sehr hohe Vermögen und Erbschaften sollten stark besteuert werden.","Zum Beispiel 50 % und mehr auf Vermögen im Millionen- bis Milliardenbereich.","e",-1],
+["Der freie Markt verteilt Ressourcen besser als der Staat.","Preise und Wettbewerb statt Planung, die Grundannahme der Marktwirtschaft.","e",1],
+["Beschäftigte werden im Kapitalismus strukturell ausgebeutet.","„Strukturell“ heißt: nicht wegen böser Chefs, sondern weil das System Gewinn aus Mehrarbeit braucht.","e",-1],
+["Privateigentum an Fabriken und Maschinen sollte abgeschafft werden.","Nicht deine Zahnbürste, sondern Produktionsmittel.","e",-1],
+["Sozialleistungen sollten gekürzt werden, damit sich Arbeit mehr lohnt.","Wer arbeitet, soll deutlich mehr haben als jemand, der Leistungen bezieht.","e",1],
+["Der Staat sollte sich insgesamt stärker aus der Wirtschaft zurückziehen.","Weniger Regulierung, niedrigere Steuern, schlankerer Staat.","e",1],
+["Gewerkschaften und Streikrecht sollten deutlich gestärkt werden.","Zum Beispiel mehr Mitbestimmung und Tarifbindung.","e",-1],
+["Klimaschutz muss Vorrang vor Wirtschaftswachstum haben.","Auch wenn Wachstum und Gewinne dadurch sinken.","e",-1],
+["Die Zuwanderung nach Deutschland sollte deutlich stärker begrenzt werden.","Gegenposition: Fachkräftemangel, Asylrecht und Humanität.","s",1],
+["Nationale Identität und Traditionen sollten stärker gepflegt werden.","Gegenposition: Vielfalt und Weltoffenheit.","s",1],
+["Kriminalität sollte vor allem mit härteren Strafen bekämpft werden.","Gegenposition: Prävention und Resozialisierung wirken besser.","s",1],
+["Queere Menschen sollten rechtlich in allem gleichgestellt sein.","Zum Beispiel Ehe, Adoption und Selbstbestimmung beim Geschlechtseintrag.","s",-1],
+["Zum Schutz der Ordnung darf der Staat Freiheitsrechte stärker einschränken.","Zum Beispiel mehr Überwachung. Gegenposition: Freiheit ist nicht verhandelbar.","s",1],
+["Eine starke Führung ist wichtiger als lange Debatten.","Schnelle Entscheidungen gegen demokratische Aushandlung.","s",1],
+["Nationale Interessen sollten Vorrang vor EU und UN haben.","Souveränität versus internationale Zusammenarbeit.","s",1],
+["Die traditionelle Familie sollte besonders gefördert werden.","Vater, Mutter, Kinder als Leitbild gegenüber anderen Lebensformen.","s",1],
+["Meinungs- und Pressefreiheit gelten auch für extreme Positionen.","Solange kein Gesetz gebrochen wird. Gegenposition: Hass und Hetze stärker begrenzen.","s",-1]
+];
+const $=id=>document.getElementById(id);
+function show(s){document.querySelectorAll("section").forEach(x=>x.classList.toggle("on",x.id==s));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.s==s));scrollTo(0,0)}
+document.querySelectorAll("[data-s]").forEach(a=>a.onclick=()=>show(a.dataset.s));
+document.querySelectorAll("[data-go]").forEach(a=>a.onclick=()=>show(a.dataset.go));
+$("faqs").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><div class="in"><p>${f[1]}</p><details class="crit"><summary>Kritiker sagen …</summary><div class="in"><p>${f[2]}</p><details class="rep"><summary>Marxistische Antwort darauf</summary><div class="in"><p>${f[3]}</p></div></details></div></details></div></details>`).join("");
+$("ps").innerHTML=PARTIES.map(p=>`<details><summary><span><span class="dot" style="background:${p[1]}"></span>${p[0]}<span class="chip">${p[2]}</span></span></summary><div class="in"><div class="mu" style="margin-bottom:6px">${p[3]}</div><div class="pt"><div><div class="lbl" style="color:var(--mu)">Kernpunkte</div>${p[4]}</div><div><div class="lbl" style="color:var(--mu)">Was die Partei entgegnen würde</div>${p[5]}</div><div class="m"><div class="lbl">Warum Marxisten es anders sehen</div>${p[6]}</div></div></div></details>`).join("");
+$("qs").innerHTML=QUOTES.map(q=>`<div class="card" style="margin:12px 0"><blockquote>${q[0]}</blockquote><div class="src">${q[1]}</div><p><b>Einfach gesagt:</b> ${q[2]}</p></div>`).join("");
+let i=0,sum={e:0,s:0},max={e:0,s:0};
+Q.forEach(q=>max[q[2]]+=2);
+const OPT=[["Stimme voll zu",2],["Stimme eher zu",1],["Neutral",0],["Stimme eher nicht zu",-1],["Lehne klar ab",-2]];
+function ask(){const q=Q[i];$("pb").style.width=(i/Q.length*100)+"%";$("cnt").textContent=`Frage ${i+1} von ${Q.length}`;$("qt").textContent=q[0];$("ex").textContent=q[1];$("ex").classList.remove("on");
+$("sc").innerHTML=OPT.map(o=>`<button data-v="${o[1]}">${o[0]}</button>`).join("");
+$("sc").querySelectorAll("button").forEach(b=>b.onclick=()=>{sum[q[2]]+=(+b.dataset.v)*q[3];i++;i<Q.length?ask():finish()})}
+$("ib").onclick=()=>$("ex").classList.toggle("on");
+$("start").onclick=()=>{i=0;sum={e:0,s:0};$("intro").style.display="none";$("res").style.display="none";$("quiz").style.display="block";ask()};
+function camp(e,s){
+ if(e<=-.7&&s<=.3)return["Genosse / Genossin","Du denkst wie ein Marxist: Gemeinsames Eigentum, Kritik an der Gewinnlogik und Klassenfragen sind dir wichtig. Willkommen, Comrade!","l"];
+ if(e<=-.7)return["Radikale Linke mit autoritärem Zug","Wirtschaftlich klar links, gesellschaftlich für starke Ordnung und Staat.","l"];
+ if(e<=-.25)return["Sozialistisch / sozialdemokratisch","Starker Sozialstaat, höhere Steuern auf Vermögen und mehr Schutz für Beschäftigte, meist im Rahmen der Marktwirtschaft.",""];
+ if(e<=.25&&s<=.25)return["Pragmatische Mitte","Du mischst Markt und Staat und hängst an keinem Lager fest.",""];
+ if(e<=.25)return["Sozial-konservativ","Wirtschaftlich gemischt, gesellschaftlich eher traditionell und ordnungsorientiert.",""];
+ if(s>.7)return["Nationalkonservativ bis rechtsaußen","Starke Betonung von Nation, Ordnung und Begrenzung von Zuwanderung bei marktfreundlicher Wirtschaft.","r"];
+ if(s>.25)return["Konservativ-marktwirtschaftlich","Du schätzt Markt, Eigenverantwortung und Tradition.",""];
+ if(e>.7)return["Libertär / marktradikal","Möglichst wenig Staat, Freiheit in Wirtschaft und Gesellschaft.",""];
+ return["Liberal","Marktwirtschaft plus persönliche Freiheiten.",""];
+}
+function finish(){
+ $("quiz").style.display="none";
+ const e=sum.e/max.e,s=sum.s/max.s,c=camp(e,s);
+ const x=100+e*85,y=100+s*85;
+ $("res").style.display="block";
+ $("res").innerHTML=`<h2>${c[0]}</h2><p class="lead">${c[1]}</p>
+ <svg viewBox="0 0 200 215" width="100%" style="max-width:360px" role="img" aria-label="Politische Landkarte"><rect x="5" y="5" width="190" height="190" rx="10" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="1.5"/><line x1="100" y1="5" x2="100" y2="195" stroke="currentColor" stroke-opacity=".15"/><line x1="5" y1="100" x2="195" y2="100" stroke="currentColor" stroke-opacity=".15"/>
+ <text x="8" y="209">← Wirtschaft: links</text><text x="192" y="209" text-anchor="end">rechts →</text><text x="100" y="17" text-anchor="middle">autoritär</text><text x="100" y="191" text-anchor="middle">freiheitlich</text>
+ <circle cx="${x}" cy="${y}" r="8" fill="#d7263d" stroke="#fff" stroke-width="3"/></svg>
+ <p class="mu">Wirtschaft ${Math.round(e*100)} (−100 marxistisch, +100 marktradikal), Gesellschaft ${Math.round(s*100)} (−100 freiheitlich, +100 autoritär). Nur ein Spaßtest. Für eine Parteiempfehlung nutze den Wahl-O-Mat.</p>
+ <button class="btn" id="again">Nochmal</button>`;
+ $("again").onclick=()=>{$("res").style.display="none";$("intro").style.display="block"};
+ if(c[2])fx(c[2]);
+}
+function fx(t){const o=$("ov");o.className="ov on "+t;
+ o.innerHTML=t=="l"?`<div><div class="big">★</div><h1>Genosse!</h1><p>Du stehst am linken Rand des Spektrums.</p><button class="btn g" id="cl">Weiter</button></div>`+Array.from({length:12},(_,k)=>`<span class="cf" style="left:${k*8+3}%;animation-delay:${k*.25}s">★</span>`).join("")
+ :`<div><div class="big">⚠</div><h1>Rechtsaußen!</h1><p>Deine Antworten liegen sehr weit rechts der Mitte, am äußersten Rand des Spektrums.</p><button class="btn g" id="cl">Weiter</button></div>`;
+ $("cl").onclick=()=>{o.className="ov";o.innerHTML=""};
+}
+const SYS="Du bist der Genosse-Bot einer deutschsprachigen Hobby-Website, die Marxismus einfach erklärt. Antworte immer auf Deutsch, in einfacher, freundlicher Sprache, maximal etwa 150 Wörter, ohne Markdown-Formatierung. Erkläre Fragen aus marxistischer Sicht und kennzeichne das (z. B. 'Aus marxistischer Sicht …'). Bei umstrittenen Themen erwähne in ein bis zwei Sätzen, was Kritiker einwenden. Sei bei historischen Fakten ehrlich, auch bei Verbrechen und Diktaturen in sozialistischen Staaten; du darfst erklären, dass Marxisten das unterschiedlich einordnen. Keine Aufrufe zu Gewalt, keine Beleidigungen von Personen. Behandle alle Parteien nach demselben Maßstab. Gib keine Wahlempfehlung für eine Partei, sondern verweise bei Wahlfragen auf den Wahl-O-Mat der bpb. Bei Themen, die nichts mit Politik, Wirtschaft, Gesellschaft oder Marxismus zu tun haben, lenke freundlich zurück.";
+const H=[];let busy=false;
+const add=(t,c)=>{const d=document.createElement('div');d.className='mg '+c;d.textContent=t;$('cm').appendChild(d);$('cm').scrollTop=1e9;return d};
+const SUG=['Was ist Mehrwert?','Warum ist Privateigentum für Marx ein Problem?','Was ist der Unterschied zwischen Marx und der DDR?'];
+$('cs').innerHTML=SUG.map(s=>`<button>${s}</button>`).join('');
+$('cs').querySelectorAll('button').forEach(b=>b.onclick=()=>send(b.textContent));
+$('cb').onclick=()=>{$('cp').classList.add('on');$('cb').style.display='none';$('ci').focus()};
+$('cx').onclick=()=>{$('cp').classList.remove('on');$('cb').style.display='block'};
+add('Hallo, Genosse! Frag mich etwas über Marxismus, Kapitalismus oder aktuelle Themen. Ich antworte aus marxistischer Sicht.','b');
+let SM=null;
+async function send(q){
+ q=(q||$('ci').value).trim();if(!q||busy||!SM)return;
+ busy=true;$('cg').disabled=true;$('ci').value='';$('cs').style.display='none';
+ add(q,'u');H.push(['Frage',q]);
+ const out=add('…','b');
+ const hist=H.slice(-8).map(m=>m[0]+': '+m[1]).join('\n');
+ try{
+  const r=await SM(SYS+'\n\nBisheriges Gespräch:\n'+hist+'\n\nAntworte nur auf die letzte Frage.',{cache:false,onText:({text})=>{out.textContent=text}});
+  out.textContent=r.text;H.push(['Antwort',r.text]);
+ }catch(e){
+  out.textContent=e&&e.code==='rate_limited'?'Gerade zu viele Anfragen, bitte versuche es gleich noch einmal.':'Die Antwort hat leider nicht geklappt. Versuche es bitte nochmal.';
+  if(e&&e.code==='not_granted')$('cb').style.display='none';
+ }
+ busy=false;$('cg').disabled=false;$('ci').focus();
+}
+$('cg').onclick=()=>send();
+$('ci').onkeydown=e=>{if(e.key==='Enter')send()};
+(async()=>{try{const s=await claude.use('sample');if(s){SM=s;$('cb').style.display='block'}}catch(e){}})();
+$('lk').onclick=()=>$('lk').select();
+if(/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname)){$('lk').value=location.origin+location.pathname}
+$('lc').onclick=async()=>{
+ const v=$('lk').value;let ok=false;
+ try{await navigator.clipboard.writeText(v);ok=true}catch(e){try{$('lk').select();ok=document.execCommand('copy')}catch(e2){}}
+ $('lm').textContent=ok?'Link kopiert ✓':'Kopieren hat nicht geklappt. Markiere den Link und kopiere ihn von Hand.';
+};
+</script>
+</body>
+</html>
